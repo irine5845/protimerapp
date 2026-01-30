@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Timer & Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- THEME TOGGLE -->
+  <button onclick="toggleTheme()" class="theme-btn">🌓 Toggle Theme</button>
+
+  <!-- STOPWATCH -->
+  <h2>⏱ Stopwatch</h2>
+  <div class="display" id="stopwatch">00:00:00</div>
+  <div class="buttons">
+    <button onclick="startStopwatch()">Start</button>
+    <button onclick="pauseStopwatch()">Pause</button>
+    <button onclick="lapStopwatch()">Lap</button>
+    <button onclick="resetStopwatch()">Reset</button>
+    <button onclick="exportLaps()">Export Laps</button>
+  </div>
+  <div class="laps" id="laps"></div>
+
+  <hr>
+
+  <!-- TIMER -->
+  <h2>⏲ Timer</h2>
+  <div class="inputs">
+    <input type="number" id="minutes" placeholder="Min" min="0">
+    <input type="number" id="seconds" placeholder="Sec" min="0">
+    <select id="alarmSound">
+      <option value="bird">Bird</option>
+      <option value="bell">Bell</option>
+      <option value="dog">Dog</option>
+    </select>
+  </div>
+  <div class="display" id="timer">00:00</div>
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+  <div class="buttons">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+</div>
+
+<!-- AUDIO ELEMENT -->
+<audio id="alarm"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
